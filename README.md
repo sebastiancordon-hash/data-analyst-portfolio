@@ -13,8 +13,9 @@ I'm looking for **remote Data Analyst roles** in the US, Europe or Colombia.
 | [NovaRetail+: what drives customer revenue](./NovaRetail) | Exploratory correlation analysis on 15,000 customers (Pearson, Spearman, point-biserial, Cramér's V) with business findings, limits of the evidence and next steps | Python · pandas · SciPy · seaborn |
 | [ConnectaTel: customer profiling & segmentation](./ConnectaTel) | Data quality (sentinels, impossible dates, MAR nulls), usage profiling, outliers, customer segmentation and plan-design recommendations | Python · pandas · seaborn · matplotlib |
 | [LATAM urban mobility vs. economic productivity](./Movilidad) | Merging 1M+ traffic records with city economics to rank cities for transport investment | Python · pandas · SciPy · matplotlib |
+| [Walmart sales: department performance summary](./Walmart) | Spreadsheet project on 95K weekly sales records: data cleaning, pivot tables, KPIs and a dashboard showing that 4 departments drive 45.6% of 2012 sales | Excel / Google Sheets · pivot tables · VLOOKUP |
 
-> Notebooks are written in Spanish. Datasets come from the TripleTen bootcamp (educational use) and are included in each project's `data/` folder where applicable.
+> Notebooks and spreadsheets are written in Spanish. Datasets come from the TripleTen bootcamp (educational use) and are included in each project's `data/` folder where applicable.
 
 ## Skills
 
