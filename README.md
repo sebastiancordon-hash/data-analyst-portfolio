@@ -14,6 +14,8 @@ I'm looking for **remote Data Analyst roles** in the US, Europe or Colombia.
 | [ConnectaTel: customer profiling & segmentation](./ConnectaTel) | Data quality (sentinels, impossible dates, MAR nulls), usage profiling, outliers, customer segmentation and plan-design recommendations | Python · pandas · seaborn · matplotlib |
 | [LATAM urban mobility vs. economic productivity](./Movilidad) | Merging 1M+ traffic records with city economics to rank cities for transport investment | Python · pandas · SciPy · matplotlib |
 | [Walmart sales: department performance summary](./Walmart) | Spreadsheet project on 95K weekly sales records: data cleaning, pivot tables, KPIs and a dashboard showing that 4 departments drive 45.6% of 2012 sales | Excel / Google Sheets · pivot tables · VLOOKUP |
+| [MercadoLibre: purchase funnel & retention](./MercadoLibre) | Funnel and cohort-retention analysis across 10 LATAM countries: biggest drop-off (product selection to cart, -85.7%), D28 retention of only 2-3%, and prioritized recommendations | Excel / Google Sheets · funnel analysis · cohorts |
+| [Tech sales: data cleaning & executive summary](./LimpiezaVentas) | Cleaning and summarizing 753 electronics sales transactions (missing values, inconsistent city names), with KPIs, charts and data-backed business recommendations | Excel / Google Sheets · data cleaning · charts |
 
 > Notebooks and spreadsheets are written in Spanish. Datasets come from the TripleTen bootcamp (educational use) and are included in each project's `data/` folder where applicable.
 
